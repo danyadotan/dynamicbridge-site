@@ -36,7 +36,7 @@
       "jobTitle": "Founder & Systems Architect",
       "worksFor": { "@id": "https://www.dynamicbridge.io/#org" },
       "description": "Clinician with a decade of practice in CBT and ACT, specializing in executive function. Founder of Bridge-iT.",
-      "sameAs": ["https://github.com/danyadotan"]
+      "sameAs": ["https://github.com/danyadotan", "https://www.linkedin.com/in/danya-dotan/"]
     },
     {
       "@type": "SoftwareApplication",
@@ -53,6 +53,42 @@
       "applicationCategory": "LifestyleApplication",
       "description": "A physical execution trigger for the home: one point, one bounded loop, one completion condition.",
       "publisher": { "@id": "https://www.dynamicbridge.io/#org" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Bridget: Teen Talk",
+      "url": "https://bridget-adhd.vercel.app/teens-en.html",
+      "applicationCategory": "EducationalApplication",
+      "inLanguage": [
+        "en",
+        "he"
+      ],
+      "isAccessibleForFree": true,
+      "description": "A change of plans, a slammed door, a request for space. Choose what happened and get one sentence to try with your teenager, one action and a moment to pause.",
+      "author": {
+        "@id": "https://www.dynamicbridge.io/#danya"
+      },
+      "publisher": {
+        "@id": "https://www.dynamicbridge.io/#org"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Bridget: ADHD for Women",
+      "url": "https://bridget-adhd.vercel.app/women-en.html",
+      "applicationCategory": "ProductivityApplication",
+      "inLanguage": [
+        "en",
+        "he"
+      ],
+      "isAccessibleForFree": true,
+      "description": "Trying to pick up a task after an interruption? Choose what got in the way and what you have available. Get one small action and a note for when you come back.",
+      "author": {
+        "@id": "https://www.dynamicbridge.io/#danya"
+      },
+      "publisher": {
+        "@id": "https://www.dynamicbridge.io/#org"
+      }
     },
     {
       "@type": "SoftwareApplication",
@@ -84,7 +120,7 @@
 }
 </script>
 <style>
-/* Layout: one reading column; the platform loop runs as a horizontal track of stations that stacks on phones; branches as a 5-cell lattice. */
+/* Layout: one reading column; the platform loop runs as a horizontal track of stations that stacks on phones; branches as a responsive grid. */
 :root {
   --ground: #F1F4F2;
   --panel: #E6ECE8;
@@ -224,6 +260,7 @@ footer { padding-block: 28px 40px; border-top: 1px solid var(--rule); color: var
       <a href="#thesis">Thesis</a>
       <a href="#platform">Platform</a>
       <a href="#branches">Branches</a>
+      <a href="#adhd">ADHD tools</a>
       <a href="#principles">Principles</a>
       <a href="#evolution">Evolution</a>
       <a href="#contact">Contact</a>
@@ -310,6 +347,21 @@ footer { padding-block: 28px 40px; border-top: 1px solid var(--rule); color: var
           <!-- TODO: add the new demo link here -->
         </div>
       </div>
+      <div class="branch" id="adhd">
+        <p class="label">Everyday ADHD support</p>
+        <div class="proj">
+          <h3>Bridget: Teen Talk</h3>
+          <p>A change of plans, a slammed door, a request for space. Choose what happened and get one sentence to try with your teenager, one action and a moment to pause.</p>
+          <a class="go" href="https://bridget-adhd.vercel.app/teens-en.html">Find the words →</a>
+          <a class="go" lang="he" dir="rtl" href="https://bridget-adhd.vercel.app/teens.html">לכלי להורים בעברית ←</a>
+        </div>
+        <div class="proj">
+          <h3>Bridget: ADHD for Women</h3>
+          <p>Trying to pick up a task after an interruption? Choose what got in the way and what you have available. Get one small action and a note for when you come back.</p>
+          <a class="go" href="https://bridget-adhd.vercel.app/women-en.html">Restart a task →</a>
+          <a class="go" lang="he" dir="rtl" href="https://bridget-adhd.vercel.app/women.html">לכלי לנשים בעברית ←</a>
+        </div>
+      </div>
       <div class="branch empty">
         <p class="label">Health</p>
         <p>In research. The same loop, applied to care: support that stands beside one person and closes the gap between knowing what to do and getting it done.</p>
@@ -346,13 +398,14 @@ footer { padding-block: 28px 40px; border-top: 1px solid var(--rule); color: var
     <header><p class="label">Contact</p><h2 id="contact-h">Builders, investors, clinicians, policy makers</h2>
       <p class="prose">If the layer described here is one you want to help build, write directly.</p></header>
     <div class="contact">
-      <span class="mail" id="mail">danya@dynamicbridge.io</span>
+      <a class="mail" id="mail" href="mailto:danya@dynamicbridge.io">danya@dynamicbridge.io</a>
       <button class="copy" id="copy-mail" type="button">Copy address</button>
+      <a class="go" href="https://www.linkedin.com/in/danya-dotan/">Danya Dotan on LinkedIn →</a>
       <a class="go" href="https://github.com/danyadotan">github.com/danyadotan →</a>
     </div>
   </section>
 
-  <footer><span>Bridge-iT · Dynamic Bridge · Israel</span><span>dynamicbridge.io · 2026</span></footer>
+  <footer><span>Bridge-iT by Danya Dotan</span><span><a href="https://www.dynamicbridge.io/">dynamicbridge.io</a> · Israel · 2026</span></footer>
 </div>
 
 <script>
